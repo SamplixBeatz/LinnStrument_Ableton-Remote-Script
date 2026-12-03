@@ -1,6 +1,7 @@
-# Ableton Remote Scripts for LinnStrument 128 / 200 - V2
+# Ableton Remote Scripts for LinnStrument 128 / 200 - V2/V3
 
 These scripts allow you to control Ableton using the LinnStrument's pads. Separate remote scripts are available for each LinnStrument model (128/200) for working in Session View and Arrangement View.
+V3: combined scripts (automatic switch)
 
 They are focused on live looping in session view and arranging in arrangement view (incl. keystrokes).
 
